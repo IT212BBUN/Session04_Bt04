@@ -1,7 +1,7 @@
 # BÀI 4: Phân tích & Lựa chọn (Kỹ thuật Prompt lặp tối ưu hóa thuật toán)
 
-**Họ và tên:** Lu Nhựt Đình
-**Mã sinh viên:** N24DTCN022
+**Họ và tên:** Trần Võ Hữu Tài
+**Mã sinh viên:** N24DTCN074
 
 ## 1. Đáp án lựa chọn
 **Phương án B** là đáp án tối ưu nhất.
